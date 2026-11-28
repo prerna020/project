@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "dev": "tsc -b && node ./dist/index.js",
+    "dev:memory": "tsc -b && node ./dist/index.js --memory",
     "build": "tsc -b",
+    "test": "npm run build && node --test --test-isolation=none",
     "start": "node ./dist/index.js"
   },
   "keywords": [],
